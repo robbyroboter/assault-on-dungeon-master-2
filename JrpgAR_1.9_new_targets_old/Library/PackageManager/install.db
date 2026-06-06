@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "packages": {
+    "com.ptc.vuforia.engine": {
+      "tarball": {
+        "hash": "66991474dd60",
+        "mtime": 1643220710000,
+        "size": 248517118,
+        "localPath": "D:\\Diplom\\JrpgAR_1.9_new_targets_old\\Packages\\com.ptc.vuforia.engine-10.4.4.tgz"
+      }
+    }
+  }
+}

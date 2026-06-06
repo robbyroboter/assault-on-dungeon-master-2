@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="warrior" size="1.000000 1.000000" />
+    <ImageTarget name="thief" size="1.000000 1.000000" />
+    <ImageTarget name="cyberdemonspider" size="1.000000 1.000000" />
+    <ImageTarget name="grount" size="1.000000 1.000000" />
+    <ImageTarget name="spider" size="1.000000 1.000000" />
+    <ImageTarget name="demonspider" size="1.000000 1.000000" />
+    <ImageTarget name="dungeon_master" size="1.000000 1.000000" />
+    <ImageTarget name="necromancer" size="1.000000 1.000000" />
+    <ImageTarget name="mage" size="1.000000 1.000000" />
+  </Tracking>
+</QCARConfig>

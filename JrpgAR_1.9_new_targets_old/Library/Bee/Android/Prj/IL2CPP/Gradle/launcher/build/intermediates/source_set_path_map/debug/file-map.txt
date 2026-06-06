@@ -1,0 +1,10 @@
+com.RosticGames.AssaultOnDungeonMaster.launcher-jetified-core-1.22.0-0 C:\Users\rosti\.gradle\caches\transforms-3\7997e0501e794508602604c217bba7cd\transformed\jetified-core-1.22.0\res
+com.RosticGames.AssaultOnDungeonMaster.launcher-pngs-1 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\pngs\debug
+com.RosticGames.AssaultOnDungeonMaster.launcher-resValues-2 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\resValues\debug
+com.RosticGames.AssaultOnDungeonMaster.launcher-rs-3 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\generated\res\rs\debug
+com.RosticGames.AssaultOnDungeonMaster.launcher-mergeDebugResources-4 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.RosticGames.AssaultOnDungeonMaster.launcher-mergeDebugResources-5 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.RosticGames.AssaultOnDungeonMaster.launcher-merged_res-6 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\build\intermediates\merged_res\debug
+com.RosticGames.AssaultOnDungeonMaster.launcher-debug-7 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\debug\res
+com.RosticGames.AssaultOnDungeonMaster.launcher-main-8 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\launcher\src\main\res
+com.RosticGames.AssaultOnDungeonMaster.launcher-packaged_res-9 D:\Diplom\JrpgAR_1.9_new_targets_old\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\packaged_res\debug
